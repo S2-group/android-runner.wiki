@@ -1,5 +1,4 @@
 # Table of Contents
-- [How to Cite Android Runner](./How-to-Cite-Android-Runner)
 - [Setup](./Setup)
 - [Quick Start](./Quick-Start)
 - [Experiment Configuration](./Experiment-Configuration)
