@@ -1,6 +1,6 @@
 # Table of Contents
 - [Setup](./Setup)
-- [Quick Start](./Quick-Start)
+- [Quick Start](./Running-an-Experiment)
 - [Experiment Configuration](./Experiment-Configuration)
   - [devices.json](./Experiment-Configuration#devicesjson)
   - [config.json](./Experiment-Configuration#configjson)
