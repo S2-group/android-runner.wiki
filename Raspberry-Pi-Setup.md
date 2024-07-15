@@ -30,9 +30,9 @@ To get the RPis local IP address login to your routers settings (very often it i
 
 Finally, connect to the RPi from your own computer by running the following command:
 ```
-ssh pi@192.168.1.x
+ssh <chosen_username>@192.168.1.x
 ```
-Of course replacing the 192.168.1.x with the IP address of the RPi on your local network. Then type in the password and you are in!
+Of course replacing the 192.168.1.x with the IP address of the RPi on your local network. Then type in the password you set and you are in!
 
 If you want you can configure the RPI some more by running the following command in the SSH shell:
 ```
